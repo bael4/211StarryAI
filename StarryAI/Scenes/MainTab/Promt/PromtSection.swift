@@ -26,7 +26,7 @@ struct PromtSection: View {
 
             HeaderView()
                 .padding(.horizontal, 16)
-//            
+
             HStack(spacing: .zero) {
                 ForEach(CreateType.allCases, id: \.self) { type in
                     let isSelected = type == createType
@@ -46,8 +46,7 @@ struct PromtSection: View {
                     }
                 }
             }
-            
-            // Контент в зависимости от выбранного типа
+
             if createType == .video {
                 GenerateVideoFromPrompt(prompt: $videoGenerationViewModel.prompt)
                     .imageSelection(viewModel: videoGenerationViewModel, target: .prompt)
@@ -55,8 +54,9 @@ struct PromtSection: View {
                 GeneratePhotoFromPrompt(prompt: $photoGenerationViewModel.prompt)
                     .imageSelection(viewModel: photoGenerationViewModel, target: .prompt)
             }
+
         }
-        .sheet(isPresented: $navigationManager.showPhotoRecommendationForVideo, content: {
+        .sheet(isPresented: $navigationManager.showPhotoRecommendation, content: {
             PhotoAddRecommendation(action: {
                 if createType == .video {
                     videoGenerationViewModel.showConfirmation = true

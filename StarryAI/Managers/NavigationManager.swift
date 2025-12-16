@@ -16,6 +16,7 @@ final class NavigationManager: ObservableObject {
     @Published var showTokenView: Bool = false
     @Published var showSettingsView: Bool = false
     
+    @Published var showPhotoRecommendation: Bool = false
     @Published var showPhotoRecommendationForVideo: Bool = false
     @Published var showPhotoRecommendationForPhoto: Bool = false
     

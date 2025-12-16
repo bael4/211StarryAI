@@ -145,7 +145,7 @@ struct GenerateVideoFromPrompt: View, KeyboardReadable {
                     }
             } else {
                 Button {
-                    navigationManager.showPhotoRecommendationForVideo = true
+                    navigationManager.showPhotoRecommendation = true
                 } label: {
                     VStack(spacing: 4) {
                         Image("tray.and.arrow.down.fill")
