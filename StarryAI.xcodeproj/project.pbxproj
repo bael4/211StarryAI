@@ -6,13 +6,32 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BEBB90B52EED64CC0047C2EC /* ApphudSDK in Frameworks */ = {isa = PBXBuildFile; productRef = BEBB90B42EED64CC0047C2EC /* ApphudSDK */; };
+		BEBB90B82EED64F30047C2EC /* Moya in Frameworks */ = {isa = PBXBuildFile; productRef = BEBB90B72EED64F30047C2EC /* Moya */; };
+		BEBB90BB2EED650D0047C2EC /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = BEBB90BA2EED650D0047C2EC /* Lottie */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		BEBB8DDC2EED61230047C2EC /* StarryAI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StarryAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		BEBB90BD2EED8C6F0047C2EC /* Exceptions for "StarryAI" folder in "StarryAI" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = BEBB8DDB2EED61230047C2EC /* StarryAI */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		BEBB8DDE2EED61230047C2EC /* StarryAI */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				BEBB90BD2EED8C6F0047C2EC /* Exceptions for "StarryAI" folder in "StarryAI" target */,
+			);
 			path = StarryAI;
 			sourceTree = "<group>";
 		};
@@ -23,6 +42,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BEBB90B82EED64F30047C2EC /* Moya in Frameworks */,
+				BEBB90B52EED64CC0047C2EC /* ApphudSDK in Frameworks */,
+				BEBB90BB2EED650D0047C2EC /* Lottie in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +87,9 @@
 			);
 			name = StarryAI;
 			packageProductDependencies = (
+				BEBB90B42EED64CC0047C2EC /* ApphudSDK */,
+				BEBB90B72EED64F30047C2EC /* Moya */,
+				BEBB90BA2EED650D0047C2EC /* Lottie */,
 			);
 			productName = StarryAI;
 			productReference = BEBB8DDC2EED61230047C2EC /* StarryAI.app */;
@@ -94,6 +119,11 @@
 			);
 			mainGroup = BEBB8DD32EED61230047C2EC;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BEBB90B32EED64CC0047C2EC /* XCRemoteSwiftPackageReference "ApphudSDK" */,
+				BEBB90B62EED64F30047C2EC /* XCRemoteSwiftPackageReference "Moya" */,
+				BEBB90B92EED650D0047C2EC /* XCRemoteSwiftPackageReference "lottie-ios" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = BEBB8DDD2EED61230047C2EC /* Products */;
 			projectDirPath = "";
@@ -256,11 +286,16 @@
 				DEVELOPMENT_TEAM = 5D8GMHCN78;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StarryAI/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used to take pictures and record videos, which are then processed for image and video generation within the app.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "The app requires access to the photo library to select images for processing and image generation.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We use your device’s advertising identifier (IDFA) to measure how users discover the app through ads. This does not affect access to the app and is completely optional.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -269,12 +304,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.landMan.app.ai.StarryAI;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -288,11 +327,16 @@
 				DEVELOPMENT_TEAM = 5D8GMHCN78;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StarryAI/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used to take pictures and record videos, which are then processed for image and video generation within the app.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "The app requires access to the photo library to select images for processing and image generation.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We use your device’s advertising identifier (IDFA) to measure how users discover the app through ads. This does not affect access to the app and is completely optional.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -301,12 +345,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.landMan.app.ai.StarryAI;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -332,6 +380,51 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BEBB90B32EED64CC0047C2EC /* XCRemoteSwiftPackageReference "ApphudSDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apphud/ApphudSDK";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.0.0;
+			};
+		};
+		BEBB90B62EED64F30047C2EC /* XCRemoteSwiftPackageReference "Moya" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Moya/Moya";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 15.0.3;
+			};
+		};
+		BEBB90B92EED650D0047C2EC /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.5.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BEBB90B42EED64CC0047C2EC /* ApphudSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BEBB90B32EED64CC0047C2EC /* XCRemoteSwiftPackageReference "ApphudSDK" */;
+			productName = ApphudSDK;
+		};
+		BEBB90B72EED64F30047C2EC /* Moya */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BEBB90B62EED64F30047C2EC /* XCRemoteSwiftPackageReference "Moya" */;
+			productName = Moya;
+		};
+		BEBB90BA2EED650D0047C2EC /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BEBB90B92EED650D0047C2EC /* XCRemoteSwiftPackageReference "lottie-ios" */;
+			productName = Lottie;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = BEBB8DD42EED61230047C2EC /* Project object */;
 }
